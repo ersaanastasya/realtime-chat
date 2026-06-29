@@ -44,11 +44,11 @@
 
     @else
 
-        <div class="flex h-full items-center justify-center text-gray-400 text-lg">
+        <!-- <div class="flex h-full items-center justify-center text-gray-400 text-lg">
 
             💖 Pilih teman untuk mulai chatting
 
-        </div>
+        </div> -->
 
     @endif
 

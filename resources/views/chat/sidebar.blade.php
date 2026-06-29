@@ -17,9 +17,9 @@
                     🌸 R-Chat
                 </h1>
 
-                <p class="text-sm text-pink-100">
+                <!-- <p class="text-sm text-pink-100">
                     Stay Connected, Stay Cute ✨
-                </p>
+                </p> -->
 
             </div>
 

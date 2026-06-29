@@ -1,20 +1,26 @@
 <?php
-use App\Http\Controllers\ProfileController;
+
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\ChatController;
 
+/*
+|--------------------------------------------------------------------------
+| Web Routes
+|--------------------------------------------------------------------------
+*/
 
-Route::middleware('auth')->group(function () {
-    Route::get('/chat', [ChatController::class, 'index'])
-    ->name('chat');
+Route::get('/', function () {
+    return redirect('/chat');
+});
 
-    Route::get('/chat/{user}',
-        [ChatController::class,'show'])
-        ->name('chat.show');
+Route::middleware(['auth'])->group(function () {
 
-    Route::post('/chat/{user}',
-    [ChatController::class,'send'])
-    ->name('chat.send');
+    Route::get('/chat', [ChatController::class, 'index'])->name('chat');
+
+    Route::get('/chat/{user}', [ChatController::class, 'show'])->name('chat.show');
+
+    Route::post('/chat/{user}', [ChatController::class, 'send'])->name('chat.send');
+
 });
 
 require __DIR__.'/auth.php';
